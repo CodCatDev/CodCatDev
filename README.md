@@ -28,3 +28,14 @@
       <img alt="github-snake" src="https://raw.githubusercontent.com/CodCatDev/CodCatDev/output/github-contribution-grid-snake.svg" />
     </picture>
 </div>
+
+## Support development
+
+If you find my projects useful and want to support future updates, you can buy me a coffee or leave a tip:
+
+[![Boosty](https://img.shields.io/badge/SUPPORT-BOOSTY-fab387.svg?style=for-the-badge&logo=boosty&color=fab387&logoColor=fab387&labelColor=302D41
+)](https://boosty.to/codcatdev)
+[![DonationAlerts](https://img.shields.io/badge/DONATE-DALINK-f9e2af.svg?style=for-the-badge&logo=buymeacoffee&color=f9e2af&logoColor=f9e2af&labelColor=302D41
+)](https://dalink.to/codcatdev)
+
+* **TON/GRAM (TON-NET):** `UQDXCSHWFiftLlU4FkmD58dObB_JKa1IK9pdIlxGedW3xDQG`
